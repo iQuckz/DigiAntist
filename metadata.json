@@ -1,0 +1,6 @@
+{
+  "name": "Zedlink Telegram Bot",
+  "description": "A highly performant Telegram group management bot designed to run on Cloudflare Workers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
